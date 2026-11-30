@@ -335,6 +335,8 @@
 <style id="mobile-hero-css">@media (max-width:600px){.post-hero{height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:3/2}.post-hero__img{background-size:cover!important;background-position:center!important}.post-hero__img img{height:100%!important;object-fit:cover}.post-header{padding-top:28px!important}.breadcrumb{margin-bottom:16px!important}.post-category-badge{margin-bottom:14px!important}}</style>
 <style id="breadcrumb-css">.breadcrumb{text-transform:uppercase;letter-spacing:.16em!important;font-size:.66rem!important}.breadcrumb a{text-decoration:none;padding:6px 2px}.breadcrumb a:hover{color:var(--gold,#9B8968)}</style>
 <style id="post-deck-css">.post-deck{font-family:var(--serif,Georgia,serif);font-style:italic;font-size:clamp(1.05rem,1.8vw,1.25rem);line-height:1.5;color:var(--gold-dark,#7A6B50);max-width:620px;margin:-14px auto 26px;text-align:center}</style>
+<style id="internal-links-css">.internal-links{margin:56px 0;padding:36px 40px;border:1px solid var(--border,#EAE5DF);background:var(--white,#fff)}.internal-links__title{display:block;font-size:.67rem;letter-spacing:.18em;text-transform:uppercase;color:var(--text-muted,#6B6462);margin-bottom:20px}.internal-links ul{display:flex;flex-direction:column;gap:14px;list-style:none;margin:0;padding:0}.internal-links li{display:flex;align-items:flex-start;gap:12px;margin:0}.internal-links li::before{content:"\2192";color:var(--gold,#9B8968);font-size:.9rem;flex-shrink:0;margin-top:2px}.internal-links a{font-size:.95rem;color:var(--text,#1D1B19);border-bottom:1px solid var(--border,#EAE5DF);padding-bottom:2px;text-decoration:none;transition:color .2s,border-color .2s}.internal-links a:hover{color:var(--gold,#9B8968);border-color:var(--gold,#9B8968)}@media (max-width:680px){.internal-links{padding:28px 24px}}</style>
+<style id="next-read-css">.internal-links--single{padding:32px 40px}.next-read{display:block;text-decoration:none;color:inherit;border:0!important}.next-read__title{display:block;font-family:var(--serif,"Playfair Display",Georgia,serif);font-size:1.35rem;line-height:1.35;color:var(--text,#1D1B19);margin-bottom:10px}.next-read__excerpt{display:block;font-size:.93rem;line-height:1.7;color:var(--text-muted,#6B6462);margin-bottom:14px}.next-read__cta{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-dark,#7A6B50)}.next-read:hover .next-read__title{color:var(--gold,#9B8968)}@media (max-width:680px){.internal-links--single{padding:26px 24px}.next-read__title{font-size:1.2rem}}</style>
 </head>
 <body>
 
@@ -581,14 +583,6 @@
 
 
     <!-- Internal links — same travel pillar -->
-    <div class="internal-links">
-        <span class="internal-links__title">You might also want to read</span>
-        <ul>
-            <li><a href="/post-small-sanctuary">How to Make a Small Space Feel Like a Sanctuary</a></li>
-            <li><a href="/post-japan-simplicity">Japanese Minimalism: On Space, Simplicity &amp; Enough</a></li>
-            <li><a href="/post-buy-less-choose-better">Buy Less, Choose Better: How to Shop Intentionally</a></li>
-        </ul>
-    </div>
 
 
     <h2>What Maui <em>Really Gave Me</em></h2>
@@ -643,6 +637,12 @@
             I'd love to hear it — please share with me in the comments. ✦</em>
         </p>
     </div>
+
+
+  <div class="internal-links internal-links--single" data-variant="single">
+    <span class="internal-links__title">Read this next</span>
+    <a class="next-read" href="/post-scent-space"><span class="next-read__title">How to Make Your Home Smell Good, Room by Room</span><span class="next-read__excerpt">How to make your home smell good naturally, room by room — what scent does to a space, and the candles, oils and habits I use intentionally.</span><span class="next-read__cta">Read the post &rarr;</span></a>
+  </div>
 
 <!--letters-signoff:start-->
   <p class="letters-signoff" style="margin:56px auto 0;max-width:640px;padding-top:28px;border-top:1px solid var(--border,#e8e1d7);text-align:center;font-family:var(--serif,'Playfair Display',Georgia,serif);font-style:italic;font-size:1.1rem;line-height:1.7;color:var(--text,#2A2520)">
@@ -861,14 +861,14 @@
 <section class="related-posts">
     <div class="container">
         <div class="section-header">
-            <h2 class="section-title">Keep <em>Reading</em></h2>
+            <h2 class="section-title">You might also <em>love</em></h2>
         </div>
         <div class="related-grid">
 
             <article class="post-card">
                 <a href="/post-nyc-love">
                     <div class="post-card__img-wrap">
-                        <img class="post-card__img" src="images/NYC_love_hero.jpg" alt="The City That Promised a Love Story" loading="lazy" width="1600" height="1067">
+                        <img class="post-card__img" src="images/NYC_love_hero.jpg" alt="Dating in NYC: What New York Teaches You About Love" loading="lazy" width="1600" height="1067">
                     </div>
                 </a>
                 <div class="post-card__body">
@@ -881,32 +881,32 @@
             </article>
 
             <article class="post-card">
-                <a href="/post-burnout">
+                <a href="/post-solo-female-travel">
                     <div class="post-card__img-wrap">
-                        <img class="post-card__img" src="images/pexels-cordero-17343820.jpg" alt="What If You're Not Lazy — You're Burned Out?" loading="lazy" width="1600" height="990">
+                        <img class="post-card__img" src="images/solo-female-travel-hero.jpg" alt="Solo Female Travel: Why to Go (and How to Start)" loading="lazy" width="1800" height="1200">
                     </div>
                 </a>
                 <div class="post-card__body">
-                    <a href="/mind" class="category-label">Mind</a>
+                    <a href="/travel" class="category-label">Travel</a>
                     <h3 class="post-card__title">
-                        <a href="/post-burnout">Burnout Symptoms: You're Not Lazy, You're Burned Out</a>
+                        <a href="/post-solo-female-travel">Solo Female Travel: Why to Go (and How to Start)</a>
                     </h3>
-                    <div class="post-card__date">May 7, 2026 &nbsp;·&nbsp; 6 min read</div>
+                    <div class="post-card__date">September 12, 2026 &nbsp;·&nbsp; 9 min read</div>
                 </div>
             </article>
 
             <article class="post-card">
-                <a href="/post-looking-younger">
+                <a href="/post-japan-simplicity">
                     <div class="post-card__img-wrap">
-                        <img class="post-card__img" src="images/looking-younger-hero.jpg" alt="What If Looking Younger Isn't About Your Skin — It's About What You've Let Go Of?" loading="lazy" width="1600" height="1067">
+                        <img class="post-card__img" src="images/japan-simplicity-hero.jpg" alt="Japanese Minimalism: On Space, Simplicity &amp; Enough" loading="lazy" width="1600" height="1000">
                     </div>
                 </a>
                 <div class="post-card__body">
-                    <a href="/beauty" class="category-label">Beauty</a>
+                    <a href="/living" class="category-label">Living</a>
                     <h3 class="post-card__title">
-                        <a href="/post-looking-younger">Why Some Women Look Younger, According to Science</a>
+                        <a href="/post-japan-simplicity">Japanese Minimalism: On Space, Simplicity &amp; Enough</a>
                     </h3>
-                    <div class="post-card__date">September 1, 2026  ·  10 min read</div>
+                    <div class="post-card__date">July 3, 2026 &nbsp;·&nbsp; 9 min read</div>
                 </div>
             </article>
 
@@ -986,5 +986,6 @@
 <script src="search.js" defer></script>
 <script src="footer-recent.js" defer></script>
 <script src="/pin-images.js" defer></script>
+<script src="/engagement.js" defer></script>
 </body>
 </html>

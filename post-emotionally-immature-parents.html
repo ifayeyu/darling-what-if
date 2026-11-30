@@ -254,6 +254,8 @@
 <style id="hero-pin-css">.post-hero{position:relative}.hero-pin{position:absolute;right:24px;bottom:24px;z-index:5;display:inline-flex;align-items:center;gap:10px;padding:11px 20px;background:rgba(255,255,255,.94);border:1px solid #e4dfd6;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#2A2520;text-decoration:none;box-shadow:0 2px 14px rgba(0,0,0,.10);transition:border-color .2s,color .2s}.hero-pin:hover{border-color:#E60023;color:#E60023}@media(max-width:600px){.hero-pin{right:14px;bottom:14px;padding:9px}.hero-pin span{display:none}}</style>
 <style id="mobile-hero-css">@media (max-width:600px){.post-hero{height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:3/2}.post-hero__img{background-size:cover!important;background-position:center!important}.post-hero__img img{height:100%!important;object-fit:cover}.post-header{padding-top:28px!important}.breadcrumb{margin-bottom:16px!important}.post-category-badge{margin-bottom:14px!important}}</style>
 <style id="breadcrumb-css">.breadcrumb{text-transform:uppercase;letter-spacing:.16em!important;font-size:.66rem!important}.breadcrumb a{text-decoration:none;padding:6px 2px}.breadcrumb a:hover{color:var(--gold,#9B8968)}</style>
+<style id="internal-links-css">.internal-links{margin:56px 0;padding:36px 40px;border:1px solid var(--border,#EAE5DF);background:var(--white,#fff)}.internal-links__title{display:block;font-size:.67rem;letter-spacing:.18em;text-transform:uppercase;color:var(--text-muted,#6B6462);margin-bottom:20px}.internal-links ul{display:flex;flex-direction:column;gap:14px;list-style:none;margin:0;padding:0}.internal-links li{display:flex;align-items:flex-start;gap:12px;margin:0}.internal-links li::before{content:"\2192";color:var(--gold,#9B8968);font-size:.9rem;flex-shrink:0;margin-top:2px}.internal-links a{font-size:.95rem;color:var(--text,#1D1B19);border-bottom:1px solid var(--border,#EAE5DF);padding-bottom:2px;text-decoration:none;transition:color .2s,border-color .2s}.internal-links a:hover{color:var(--gold,#9B8968);border-color:var(--gold,#9B8968)}@media (max-width:680px){.internal-links{padding:28px 24px}}</style>
+<style id="next-read-css">.internal-links--single{padding:32px 40px}.next-read{display:block;text-decoration:none;color:inherit;border:0!important}.next-read__title{display:block;font-family:var(--serif,"Playfair Display",Georgia,serif);font-size:1.35rem;line-height:1.35;color:var(--text,#1D1B19);margin-bottom:10px}.next-read__excerpt{display:block;font-size:.93rem;line-height:1.7;color:var(--text-muted,#6B6462);margin-bottom:14px}.next-read__cta{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-dark,#7A6B50)}.next-read:hover .next-read__title{color:var(--gold,#9B8968)}@media (max-width:680px){.internal-links--single{padding:26px 24px}.next-read__title{font-size:1.2rem}}</style>
 </head>
 <body>
 
@@ -413,6 +415,12 @@
     <p>The good news is the same as the hard news: you learned all of this &mdash; which means, slowly and kindly, you can learn something else. You get to put down the weight that was never yours. You get to become, for yourself, the warm and steady presence you were always waiting for. It&rsquo;s late, and it still counts, and it&rsquo;s yours to begin whenever you&rsquo;re ready.</p>
   </div>
 
+
+  <div class="internal-links internal-links--single" data-variant="single">
+    <span class="internal-links__title">Read this next</span>
+    <a class="next-read" href="/post-emotional-unavailability"><span class="next-read__title">Emotionally Unavailable: Why It Feels So Familiar</span><span class="next-read__excerpt">Why emotionally unavailable people feel so magnetic and familiar — the attachment psychology behind it, why we mistake anxiety for chemistry, and how the pattern starts to change.</span><span class="next-read__cta">Read the post &rarr;</span></a>
+  </div>
+
 <!--letters-signoff:start-->
   <p class="letters-signoff" style="margin:56px auto 0;max-width:640px;padding-top:28px;border-top:1px solid var(--border,#e8e1d7);text-align:center;font-family:var(--serif,'Playfair Display',Georgia,serif);font-style:italic;font-size:1.1rem;line-height:1.7;color:var(--text,#2A2520)">
     If this felt like a letter you needed, there are more like it.
@@ -425,14 +433,6 @@
 <!-- FAQ -->
 <section class="post-faq" aria-label="Frequently asked questions">
     <div class="faq-header">
-  <div class="internal-links">
-    <span class="internal-links__title">You might also want to read</span>
-    <ul>
-      <li><a href="/post-quiet-anxiety">High-Functioning Anxiety: 9 Signs You Might Miss</a></li>
-      <li><a href="/post-burnout">Burnout Symptoms: You're Not Lazy, You're Burned Out</a></li>
-      <li><a href="/post-quiet-love">Signs Someone Loves You: The Quiet Ways They Show It</a></li>
-    </ul>
-  </div>
 
   <h2>Frequently Asked <em>Questions</em></h2></div>
     <div class="faq-item" id="faq1">
@@ -519,22 +519,22 @@
         <div class="section-header"><h2 class="section-title">You might also <em>love</em></h2></div>
         <div class="related-grid">
             <article class="post-card">
-                <a href="/post-attachment-style"><div class="post-card__img-wrap"><img class="post-card__img" src="images/attachment-style-hero.jpg" alt="What's My Attachment Style? The 4 Styles, Gently Explained" loading="lazy" width="1800" height="1200"></div></a>
-                <div class="post-card__body"><a href="/love" class="category-label">Love</a>
-                <h3 class="post-card__title"><a href="/post-attachment-style">What's My Attachment Style? The 4 Styles, Gently Explained</a></h3>
-                <p class="post-card__date">July 10, 2026</p></div>
+                <a href="/post-enmeshment-parents"><div class="post-card__img-wrap"><img class="post-card__img" src="images/heavy-love-hero.jpg" alt="Enmeshment: 7 Signs a Parent&#x27;s Love Is Suffocating" loading="lazy" width="1600" height="1000"></div></a>
+                <div class="post-card__body"><a href="/mind" class="category-label">Mind</a>
+                <h3 class="post-card__title"><a href="/post-enmeshment-parents">Enmeshment: 7 Signs a Parent's Love Is Suffocating</a></h3>
+                <p class="post-card__date">August 11, 2026</p></div>
             </article>
             <article class="post-card">
-                <a href="/post-breakfast"><div class="post-card__img-wrap"><img class="post-card__img" src="images/breakfast-hero.jpg" alt="Before the Coffee: The Breakfast That Changes How Your Brain Works All Day" loading="lazy" width="1600" height="1044"></div></a>
-                <div class="post-card__body"><a href="/nourish" class="category-label">Nourish</a>
-                <h3 class="post-card__title"><a href="/post-breakfast">The Best Breakfast for Focus and Energy All Day</a></h3>
-                <p class="post-card__date">May 12, 2026</p></div>
+                <a href="/post-boundaries-difficult-parent"><div class="post-card__img-wrap"><img class="post-card__img" src="images/boundaries-difficult-hero.jpg" alt="Boundaries With Parents as Adults: What to Actually Say" loading="lazy" width="1600" height="1147"></div></a>
+                <div class="post-card__body"><a href="/mind" class="category-label">Mind</a>
+                <h3 class="post-card__title"><a href="/post-boundaries-difficult-parent">Boundaries With Parents as Adults: What to Actually Say</a></h3>
+                <p class="post-card__date">November 23, 2026</p></div>
             </article>
             <article class="post-card">
-                <a href="/post-gut-glow"><div class="post-card__img-wrap"><img class="post-card__img" src="images/Gut_glow_hero.jpg" alt="What If Your Gut Has Been Holding Your Glow Hostage?" loading="lazy" width="1600" height="1067"></div></a>
-                <div class="post-card__body"><a href="/beauty" class="category-label">Beauty</a>
-                <h3 class="post-card__title"><a href="/post-gut-glow">Gut Health and Skin: How Your Gut Controls Your Glow</a></h3>
-                <p class="post-card__date">June 9, 2026</p></div>
+                <a href="/post-childhood-emotional-neglect"><div class="post-card__img-wrap"><img class="post-card__img" src="images/childhood-emotional-neglect-hero.jpg" alt="Childhood Emotional Neglect: Signs in Adults &amp; Healing" loading="lazy" width="1600" height="1000"></div></a>
+                <div class="post-card__body"><a href="/mind" class="category-label">Mind</a>
+                <h3 class="post-card__title"><a href="/post-childhood-emotional-neglect">Childhood Emotional Neglect: Signs in Adults &amp; Healing</a></h3>
+                <p class="post-card__date">August 2, 2026</p></div>
             </article>
         </div>
     </div>
@@ -603,5 +603,6 @@
 <script src="search.js" defer></script>
 <script src="footer-recent.js" defer></script>
 <script src="/pin-images.js" defer></script>
+<script src="/engagement.js" defer></script>
 </body>
 </html>
