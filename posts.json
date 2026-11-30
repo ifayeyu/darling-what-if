@@ -6,7 +6,12 @@
     "date": "2026-11-29",
     "category": "mind",
     "image": "images/emotionally-absent-mom-hero.jpg",
-    "readTime": 11
+    "readTime": 11,
+    "keywords": [
+      "emotionally absent mother",
+      "emotionally unavailable mother",
+      "emotionally absent"
+    ]
   },
   {
     "slug": "post-communicate-values-dating",
@@ -15,7 +20,12 @@
     "date": "2026-11-29",
     "category": "love",
     "image": "images/communicate-values-hero.jpg",
-    "readTime": 6
+    "readTime": 6,
+    "keywords": [
+      "values in dating",
+      "what to talk about when dating",
+      "shared values"
+    ]
   },
   {
     "slug": "post-vitamin-c-skin",
@@ -24,7 +34,13 @@
     "date": "2026-11-24",
     "category": "beauty",
     "image": "images/v-c-skin-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "vitamin c for skin",
+      "vitamin c for skin benefits",
+      "vitamin c serum",
+      "vitamin c"
+    ]
   },
   {
     "slug": "post-brain-foods",
@@ -33,7 +49,12 @@
     "date": "2026-11-24",
     "category": "nourish",
     "image": "images/brain-food-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "foods for brain health",
+      "brain health",
+      "foods for brain"
+    ]
   },
   {
     "slug": "post-boundaries-difficult-parent",
@@ -42,7 +63,16 @@
     "date": "2026-11-23",
     "category": "mind",
     "image": "images/boundaries-difficult-hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "boundaries with parents",
+      "boundaries with parents as adults",
+      "set boundaries",
+      "setting boundaries",
+      "boundaries with mom",
+      "difficult mother",
+      "difficult father"
+    ]
   },
   {
     "slug": "post-how-to-care-less",
@@ -51,7 +81,13 @@
     "date": "2026-11-22",
     "category": "living",
     "image": "images/how-to-care-less-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "how to care less",
+      "how to care less about someone",
+      "care less",
+      "stop managing"
+    ]
   },
   {
     "slug": "post-happy-alone",
@@ -60,7 +96,13 @@
     "date": "2026-09-16",
     "category": "mind",
     "image": "images/happy-alone-hero.jpg",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "how to be happy alone",
+      "happy alone",
+      "being alone",
+      "solitude"
+    ]
   },
   {
     "slug": "post-husband-material",
@@ -69,7 +111,11 @@
     "date": "2026-09-15",
     "category": "love",
     "image": "images/husband-material-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "husband material",
+      "husband material meaning"
+    ]
   },
   {
     "slug": "post-green-flags-character",
@@ -78,7 +124,11 @@
     "date": "2026-09-15",
     "category": "love",
     "image": "images/green-flags-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "green flags in a man",
+      "green flags"
+    ]
   },
   {
     "slug": "post-digital-detox",
@@ -87,7 +137,12 @@
     "date": "2026-09-13",
     "category": "living",
     "image": "images/digital-detox-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "digital detox",
+      "digital detox phone",
+      "screen time"
+    ]
   },
   {
     "slug": "post-rest-guilt",
@@ -96,7 +151,13 @@
     "date": "2026-09-10",
     "category": "mind",
     "image": "images/rest-guilt-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "rest guilt",
+      "guilt",
+      "guilty for resting",
+      "earn your rest"
+    ]
   },
   {
     "slug": "post-solo-female-travel",
@@ -105,7 +166,14 @@
     "date": "2026-09-12",
     "category": "travel",
     "image": "images/solo-female-travel-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "solo female travel",
+      "solo female travel destinations",
+      "solo travel",
+      "traveling alone",
+      "travelling alone"
+    ]
   },
   {
     "slug": "post-slow-morning",
@@ -114,7 +182,12 @@
     "date": "2026-09-13",
     "category": "living",
     "image": "images/slow-morning-hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "slow morning routine",
+      "slow morning",
+      "morning routine"
+    ]
   },
   {
     "slug": "post-scent-space",
@@ -123,7 +196,13 @@
     "date": "2026-09-12",
     "category": "living",
     "image": "images/scent-space-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "make your home smell good",
+      "how to make your home smell good naturally",
+      "scent",
+      "smell good"
+    ]
   },
   {
     "slug": "post-hypervigilance",
@@ -132,7 +211,12 @@
     "date": "2026-09-09",
     "category": "mind",
     "image": "images/hypervigilance-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "hypervigilance",
+      "hypervigilance symptoms",
+      "hypervigilant"
+    ]
   },
   {
     "slug": "post-magnesium",
@@ -141,7 +225,12 @@
     "date": "2026-09-08",
     "category": "nourish",
     "image": "images/magnesium-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "magnesium benefits",
+      "magnesium benefits for women",
+      "magnesium"
+    ]
   },
   {
     "slug": "post-fawn-response",
@@ -150,7 +239,12 @@
     "date": "2026-09-06",
     "category": "mind",
     "image": "images/fawn-response-hero.jpg",
-    "readTime": 14
+    "readTime": 14,
+    "keywords": [
+      "fawn response",
+      "people-pleasing",
+      "people pleasing"
+    ]
   },
   {
     "slug": "post-emotional-unavailability",
@@ -159,7 +253,11 @@
     "date": "2026-09-10",
     "category": "love",
     "image": "images/emotional-unavailability-hero.jpg",
-    "readTime": 6
+    "readTime": 6,
+    "keywords": [
+      "emotionally unavailable",
+      "emotional unavailability"
+    ]
   },
   {
     "slug": "post-seed-cycling",
@@ -168,7 +266,11 @@
     "date": "2026-09-13",
     "category": "nourish",
     "image": "images/seed-cycling-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "seed cycling",
+      "seed cycling for hormones"
+    ]
   },
   {
     "slug": "post-food-glow-guide",
@@ -177,7 +279,12 @@
     "date": "2026-09-04",
     "category": "nourish",
     "image": "images/food-glow-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "foods for glowing skin",
+      "glowing skin",
+      "whole foods"
+    ]
   },
   {
     "slug": "post-self-love",
@@ -186,7 +293,13 @@
     "date": "2026-09-11",
     "category": "mind",
     "image": "images/self-love-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "love yourself",
+      "how to love yourself",
+      "self-love",
+      "loving yourself"
+    ]
   },
   {
     "slug": "post-gut-brain-connection",
@@ -195,7 +308,12 @@
     "date": "2026-08-27",
     "category": "nourish",
     "image": "images/brain-gut-connection-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "gut-brain connection",
+      "gut brain connection anxiety",
+      "gut-brain axis"
+    ]
   },
   {
     "slug": "post-slow-living-fast-world",
@@ -204,7 +322,11 @@
     "date": "2026-09-06",
     "category": "living",
     "image": "images/slow-living-hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "slow living",
+      "slow living meaning"
+    ]
   },
   {
     "slug": "post-dark-circles-tired-eyes",
@@ -213,7 +335,11 @@
     "date": "2026-09-06",
     "category": "beauty",
     "image": "images/tired-eyes-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "dark circles",
+      "dark circles under eyes"
+    ]
   },
   {
     "slug": "post-night-wind-down-routine",
@@ -222,7 +348,12 @@
     "date": "2026-07-27",
     "category": "living",
     "image": "images/night-wind-down-hero.jpg",
-    "readTime": 11
+    "readTime": 11,
+    "keywords": [
+      "wind down routine",
+      "wind down routine before bed",
+      "wind-down"
+    ]
   },
   {
     "slug": "post-growing-up-keeps-you-young",
@@ -231,7 +362,13 @@
     "date": "2026-09-03",
     "category": "mind",
     "image": "images/growing-up-young-hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "how to stay young",
+      "feeling young",
+      "stay young",
+      "growing up"
+    ]
   },
   {
     "slug": "post-choosing-someone-every-day",
@@ -240,7 +377,13 @@
     "date": "2026-09-03",
     "category": "love",
     "image": "images/choose-everyday-hero.jpg",
-    "readTime": 6
+    "readTime": 6,
+    "keywords": [
+      "choosing someone every day",
+      "choose each other every day",
+      "choose someone every day",
+      "choosing each other"
+    ]
   },
   {
     "slug": "post-clean-beauty-meaning",
@@ -249,7 +392,11 @@
     "date": "2026-09-03",
     "category": "beauty",
     "image": "images/clean-beauty-hero.jpg",
-    "readTime": 5
+    "readTime": 5,
+    "keywords": [
+      "clean beauty",
+      "clean beauty meaning"
+    ]
   },
   {
     "slug": "post-looking-younger",
@@ -258,7 +405,12 @@
     "date": "2026-09-01",
     "category": "beauty",
     "image": "images/looking-younger-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "look younger",
+      "how to look younger than your age",
+      "looking younger"
+    ]
   },
   {
     "slug": "post-relationship-mirroring",
@@ -267,7 +419,11 @@
     "date": "2026-09-01",
     "category": "love",
     "image": "images/relationship-mirroring-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "mirroring in relationships",
+      "mirroring"
+    ]
   },
   {
     "slug": "post-writing-by-hand",
@@ -276,7 +432,12 @@
     "date": "2026-08-29",
     "category": "living",
     "image": "images/writing-by-hand-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "writing by hand",
+      "writing by hand benefits",
+      "handwriting"
+    ]
   },
   {
     "slug": "post-skincare-layering-order",
@@ -285,7 +446,15 @@
     "date": "2026-08-25",
     "category": "beauty",
     "image": "images/layer-skincare-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "skincare order",
+      "skincare order morning and night",
+      "layer your skincare",
+      "layering",
+      "skincare routine",
+      "morning and night routine"
+    ]
   },
   {
     "slug": "post-attachment-style-daily-choice",
@@ -294,7 +463,12 @@
     "date": "2026-08-23",
     "category": "love",
     "image": "images/attachment-style-daily-choice-hero.jpg",
-    "readTime": 5
+    "readTime": 5,
+    "keywords": [
+      "attachment style",
+      "attachment styles in relationships",
+      "daily choice"
+    ]
   },
   {
     "slug": "post-forever-young-at-heart",
@@ -303,7 +477,11 @@
     "date": "2026-08-23",
     "category": "mind",
     "image": "images/forever-young-at-heart-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "young at heart",
+      "forever young"
+    ]
   },
   {
     "slug": "post-wabi-sabi-home",
@@ -312,7 +490,11 @@
     "date": "2026-08-12",
     "category": "living",
     "image": "images/wabi-sabi-hero.jpg",
-    "readTime": 13
+    "readTime": 13,
+    "keywords": [
+      "wabi-sabi",
+      "wabi sabi meaning"
+    ]
   },
   {
     "slug": "post-gratitude-inflammation",
@@ -321,7 +503,12 @@
     "date": "2026-08-21",
     "category": "mind",
     "image": "images/gratitude-inflammation-hero.jpg",
-    "readTime": 5
+    "readTime": 5,
+    "keywords": [
+      "benefits of gratitude",
+      "gratitude",
+      "gratitude practice"
+    ]
   },
   {
     "slug": "post-mushroom-coffee",
@@ -330,7 +517,11 @@
     "date": "2026-08-21",
     "category": "nourish",
     "image": "images/mushroom-coffee-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "mushroom coffee",
+      "mushroom coffee benefits"
+    ]
   },
   {
     "slug": "post-chronic-stress-inflammation",
@@ -339,7 +530,12 @@
     "date": "2026-08-19",
     "category": "mind",
     "image": "images/chronic-stress-hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "stress and inflammation",
+      "chronic stress",
+      "inflammation"
+    ]
   },
   {
     "slug": "post-survived-yourself",
@@ -348,7 +544,12 @@
     "date": "2026-08-16",
     "category": "mind",
     "image": "images/survived-yourself-hero.jpg",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "emotionally self-sufficient",
+      "emotionally self sufficient",
+      "self-sufficiency"
+    ]
   },
   {
     "slug": "post-hair-growth-retention",
@@ -357,7 +558,13 @@
     "date": "2026-08-15",
     "category": "beauty",
     "image": "images/hair-growth-retention-hero.jpg",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "how to grow long hair",
+      "hair growth",
+      "grow long hair",
+      "length retention"
+    ]
   },
   {
     "slug": "post-friendship-breakup",
@@ -366,7 +573,12 @@
     "date": "2026-08-15",
     "category": "love",
     "image": "images/friendship-breakup-hero.jpg",
-    "readTime": 11
+    "readTime": 11,
+    "keywords": [
+      "friendship breakup",
+      "friendship breakup grief",
+      "losing a friend"
+    ]
   },
   {
     "slug": "post-enmeshment-parents",
@@ -375,7 +587,12 @@
     "date": "2026-08-11",
     "category": "mind",
     "image": "images/heavy-love-hero.jpg",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "enmeshment",
+      "enmeshment with parents",
+      "enmeshed"
+    ]
   },
   {
     "slug": "post-self-compassion-vs-self-esteem",
@@ -384,7 +601,12 @@
     "date": "2026-08-10",
     "category": "mind",
     "image": "images/self-compassion-hero.jpg",
-    "readTime": 11
+    "readTime": 11,
+    "keywords": [
+      "self-compassion",
+      "self-esteem",
+      "inner critic"
+    ]
   },
   {
     "slug": "post-evening-sleep-routine",
@@ -393,7 +615,15 @@
     "date": "2026-08-07",
     "category": "mind",
     "image": "images/sleep-routine-hero.jpg",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "night routine for sleep",
+      "evening routine",
+      "night routine",
+      "sleep pressure",
+      "can't sleep",
+      "fall asleep"
+    ]
   },
   {
     "slug": "post-vitamin-d-hormone",
@@ -402,7 +632,11 @@
     "date": "2026-08-07",
     "category": "nourish",
     "image": "images/v-d-hormone-hero.jpg",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "vitamin d",
+      "vitamin d deficiency"
+    ]
   },
   {
     "slug": "post-eldest-daughter-syndrome",
@@ -411,7 +645,12 @@
     "date": "2026-08-05",
     "category": "mind",
     "image": "images/eldest-daughter-syndrome-hero.jpg",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "eldest daughter syndrome",
+      "eldest daughter syndrome symptoms",
+      "eldest daughter"
+    ]
   },
   {
     "slug": "post-childhood-emotional-neglect",
@@ -420,7 +659,12 @@
     "date": "2026-08-02",
     "category": "mind",
     "image": "images/childhood-emotional-neglect-hero.jpg",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "childhood emotional neglect",
+      "childhood emotional neglect in adults",
+      "emotional neglect"
+    ]
   },
   {
     "slug": "post-breakfast-for-dinner",
@@ -429,7 +673,11 @@
     "date": "2026-08-02",
     "category": "nourish",
     "image": "images/breakfast-for-dinner-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "breakfast for dinner",
+      "breakfast for dinner ideas"
+    ]
   },
   {
     "slug": "post-30-days-no-upf",
@@ -438,7 +686,12 @@
     "date": "2026-08-01",
     "category": "nourish",
     "image": "images/30days-no-upf-hero.jpg",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "ultra-processed food",
+      "ultra processed foods to avoid",
+      "ultra-processed"
+    ]
   },
   {
     "slug": "post-buy-less-choose-better",
@@ -447,7 +700,12 @@
     "date": "2026-07-13",
     "category": "living",
     "image": "images/buy-less-choose-better-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "buy less",
+      "intentional shopping",
+      "owning less"
+    ]
   },
   {
     "slug": "post-emotional-maturity",
@@ -456,7 +714,12 @@
     "date": "2026-07-29",
     "category": "love",
     "image": "images/emo-maturity-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "emotional maturity",
+      "emotional maturity in a relationship",
+      "emotionally mature"
+    ]
   },
   {
     "slug": "post-compatibility",
@@ -465,7 +728,12 @@
     "date": "2026-07-24",
     "category": "love",
     "image": "images/compatibility-hero.jpg",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "relationship compatibility",
+      "relationship compatibility test",
+      "compatible"
+    ]
   },
   {
     "slug": "post-friendship-green-flags",
@@ -474,7 +742,13 @@
     "date": "2026-07-21",
     "category": "love",
     "image": "images/friendship-green-hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "green flags in a friendship",
+      "friendship green flags",
+      "good friend",
+      "real friend"
+    ]
   },
   {
     "slug": "post-emotionally-immature-parents",
@@ -483,7 +757,12 @@
     "date": "2026-07-21",
     "category": "mind",
     "image": "images/immature-parents-1.jpg",
-    "readTime": 11
+    "readTime": 11,
+    "keywords": [
+      "emotionally immature parents",
+      "signs of emotionally immature parents",
+      "emotionally immature"
+    ]
   },
   {
     "slug": "post-collagen",
@@ -492,7 +771,11 @@
     "date": "2026-07-21",
     "category": "nourish",
     "image": "images/collagen-1.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "collagen",
+      "does collagen work"
+    ]
   },
   {
     "slug": "post-microbiome-skincare",
@@ -501,7 +784,11 @@
     "date": "2026-07-20",
     "category": "beauty",
     "image": "images/microbiome-skincare-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "microbiome skincare",
+      "skin microbiome"
+    ]
   },
   {
     "slug": "post-red-flags",
@@ -510,7 +797,11 @@
     "date": "2026-07-19",
     "category": "love",
     "image": "images/red-flag-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "red flags",
+      "red flags in a relationship"
+    ]
   },
   {
     "slug": "post-hormone-disruptors",
@@ -519,7 +810,12 @@
     "date": "2026-07-19",
     "category": "nourish",
     "image": "images/hormone-disruptors-hero.jpg",
-    "readTime": 13
+    "readTime": 13,
+    "keywords": [
+      "endocrine disruptors",
+      "endocrine disruptors list",
+      "hormone disruptors"
+    ]
   },
   {
     "slug": "post-easy-to-love",
@@ -528,7 +824,11 @@
     "date": "2026-07-17",
     "category": "love",
     "image": "images/easy-love-hero.jpg",
-    "readTime": 7
+    "readTime": 7,
+    "keywords": [
+      "hard to leave",
+      "relationship"
+    ]
   },
   {
     "slug": "post-egf-skincare",
@@ -537,7 +837,12 @@
     "date": "2026-07-16",
     "category": "beauty",
     "image": "images/egf-skincare-hero.jpg",
-    "readTime": 11
+    "readTime": 11,
+    "keywords": [
+      "egf skincare",
+      "egf skincare benefits",
+      "egf"
+    ]
   },
   {
     "slug": "post-food-fertility",
@@ -546,7 +851,11 @@
     "date": "2026-07-16",
     "category": "nourish",
     "image": "images/food-fertility-hero.jpg",
-    "readTime": 14
+    "readTime": 14,
+    "keywords": [
+      "foods for fertility",
+      "fertility"
+    ]
   },
   {
     "slug": "post-anxious-attachment",
@@ -555,7 +864,12 @@
     "date": "2026-07-14",
     "category": "love",
     "image": "images/anxious-attachment-hero.jpg",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "anxious attachment",
+      "anxious attachment style",
+      "anxiously attached"
+    ]
   },
   {
     "slug": "post-attachment-style",
@@ -564,7 +878,12 @@
     "date": "2026-07-12",
     "category": "love",
     "image": "images/attachment-style-hero.jpg",
-    "readTime": 11
+    "readTime": 11,
+    "keywords": [
+      "attachment style",
+      "attachment styles quiz",
+      "attachment styles"
+    ]
   },
   {
     "slug": "post-situationship-relationship",
@@ -573,7 +892,11 @@
     "date": "2026-07-10",
     "category": "love",
     "image": "images/situationship-relationship-hero.jpg",
-    "readTime": 11
+    "readTime": 11,
+    "keywords": [
+      "situationship",
+      "situationship vs relationship"
+    ]
   },
   {
     "slug": "post-genuinely-good-person",
@@ -582,7 +905,12 @@
     "date": "2026-07-10",
     "category": "mind",
     "image": "images/good-person-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "signs of a good person",
+      "good person",
+      "genuinely good"
+    ]
   },
   {
     "slug": "post-slow-love",
@@ -591,7 +919,11 @@
     "date": "2026-07-08",
     "category": "love",
     "image": "images/slow-love-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "falling in love slowly",
+      "slow love"
+    ]
   },
   {
     "slug": "post-nervous-system-reset",
@@ -600,7 +932,13 @@
     "date": "2026-07-08",
     "category": "mind",
     "image": "images/nervous-system-reset-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "nervous system reset",
+      "nervous system reset exercises",
+      "regulate your nervous system",
+      "dysregulated nervous system"
+    ]
   },
   {
     "slug": "post-table-no-phone",
@@ -609,7 +947,14 @@
     "date": "2026-07-06",
     "category": "living",
     "image": "images/table-no-phone-hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "phones at the dinner table",
+      "no phones at the dinner table",
+      "phones at the table",
+      "phone at the table",
+      "without your phone"
+    ]
   },
   {
     "slug": "post-japan-simplicity",
@@ -618,7 +963,11 @@
     "date": "2026-07-03",
     "category": "living",
     "image": "images/japan-simplicity-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "japanese minimalism",
+      "minimalism"
+    ]
   },
   {
     "slug": "post-choosing-comfort",
@@ -627,7 +976,12 @@
     "date": "2026-07-01",
     "category": "love",
     "image": "images/choosing-comfort-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "staying in a relationship",
+      "comfort",
+      "choosing comfort"
+    ]
   },
   {
     "slug": "post-quiet-self",
@@ -636,7 +990,12 @@
     "date": "2026-06-30",
     "category": "mind",
     "image": "images/quiet-self-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "inner voice",
+      "how to hear your inner voice",
+      "quieter version of you"
+    ]
   },
   {
     "slug": "post-hormone-foods",
@@ -645,7 +1004,14 @@
     "date": "2026-06-27",
     "category": "nourish",
     "image": "images/hormone-food-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "hormone balancing foods",
+      "hormone balancing foods for women",
+      "hormone-balancing foods",
+      "balance your hormones",
+      "hormone balance"
+    ]
   },
   {
     "slug": "post-stress-anxiety-depression",
@@ -654,7 +1020,12 @@
     "date": "2026-06-27",
     "category": "mind",
     "image": "images/stress-anxiety-depression-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "stress vs anxiety vs depression",
+      "stress vs anxiety",
+      "stress, anxiety and depression"
+    ]
   },
   {
     "slug": "post-skin-listening",
@@ -663,7 +1034,11 @@
     "date": "2026-06-25",
     "category": "beauty",
     "image": "images/skin-listening-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "skin barrier repair",
+      "skin barrier"
+    ]
   },
   {
     "slug": "post-natural-fragrance",
@@ -672,7 +1047,12 @@
     "date": "2026-06-22",
     "category": "beauty",
     "image": "images/natural-fragrance-hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "natural fragrance",
+      "natural perfume",
+      "perfume"
+    ]
   },
   {
     "slug": "post-touch-language",
@@ -681,7 +1061,12 @@
     "date": "2026-06-22",
     "category": "love",
     "image": "images/touch-language-hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "physical touch love language",
+      "love language",
+      "physical touch"
+    ]
   },
   {
     "slug": "post-rest-recovery",
@@ -690,7 +1075,12 @@
     "date": "2026-06-20",
     "category": "nourish",
     "image": "images/rest-recovery-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "rest vs recovery",
+      "rest and recovery",
+      "recovery"
+    ]
   },
   {
     "slug": "post-scalp-care",
@@ -699,7 +1089,11 @@
     "date": "2026-06-19",
     "category": "beauty",
     "image": "images/scalp-health-hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "scalp care",
+      "scalp"
+    ]
   },
   {
     "slug": "post-intj-personality",
@@ -708,7 +1102,12 @@
     "date": "2026-06-18",
     "category": "mind",
     "image": "images/INTJ-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "intj female",
+      "intj female traits",
+      "intj"
+    ]
   },
   {
     "slug": "post-plants-nervous-system",
@@ -717,7 +1116,12 @@
     "date": "2026-06-18",
     "category": "living",
     "image": "images/plants-nervous-system-hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "indoor plants",
+      "indoor plants mental health",
+      "houseplants"
+    ]
   },
   {
     "slug": "post-cruelty-free-beauty",
@@ -726,7 +1130,11 @@
     "date": "2026-06-14",
     "category": "beauty",
     "image": "images/Cruelty-free-beauty-hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "cruelty-free",
+      "cruelty free brands list"
+    ]
   },
   {
     "slug": "post-home-color-mood",
@@ -735,7 +1143,15 @@
     "date": "2026-06-12",
     "category": "living",
     "image": "images/home-color-mood-hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "calming paint colors",
+      "calming paint colors for bedroom",
+      "paint colors",
+      "paint colours",
+      "wall colour",
+      "wall color"
+    ]
   },
   {
     "slug": "post-money-wealth",
@@ -744,7 +1160,11 @@
     "date": "2026-06-11",
     "category": "mind",
     "image": "images/Money-wealth-hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "money dysmorphia",
+      "money dysmorphia meaning"
+    ]
   },
   {
     "slug": "post-gut-axis",
@@ -753,7 +1173,12 @@
     "date": "2026-06-09",
     "category": "gut-health",
     "image": "images/Gut_axis_hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "gut health",
+      "gut skin axis",
+      "your gut"
+    ]
   },
   {
     "slug": "post-gut-glow",
@@ -762,7 +1187,11 @@
     "date": "2026-06-09",
     "category": "beauty",
     "image": "images/Gut_glow_hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "gut health and skin",
+      "gut-skin axis"
+    ]
   },
   {
     "slug": "post-maui-guide",
@@ -771,7 +1200,11 @@
     "date": "2026-06-09",
     "category": "travel",
     "image": "images/Maui_guide_hero.JPG",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "maui travel guide",
+      "maui"
+    ]
   },
   {
     "slug": "post-cortisol",
@@ -780,7 +1213,14 @@
     "date": "2026-06-08",
     "category": "nourish",
     "image": "images/pexels-jahratreza-37112385.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "lower cortisol",
+      "lower cortisol naturally",
+      "cortisol levels",
+      "cortisol",
+      "tired all the time"
+    ]
   },
   {
     "slug": "post-being-loved-feeling-loved",
@@ -789,7 +1229,12 @@
     "date": "2026-06-07",
     "category": "love",
     "image": "images/Being-loved-feeling-loved-Hero.jpg",
-    "readTime": 9
+    "readTime": 9,
+    "keywords": [
+      "feeling unloved",
+      "feeling unloved in a relationship",
+      "feel loved"
+    ]
   },
   {
     "slug": "post-over-exfoliation",
@@ -798,7 +1243,13 @@
     "date": "2026-06-06",
     "category": "beauty",
     "image": "images/Over_exfoliation_hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "over-exfoliation",
+      "over exfoliation signs",
+      "over-exfoliating",
+      "exfoliating"
+    ]
   },
   {
     "slug": "post-protecting-love",
@@ -807,7 +1258,11 @@
     "date": "2026-06-03",
     "category": "love",
     "image": "images/Protecting_love_hero.jpg",
-    "readTime": 7
+    "readTime": 7,
+    "keywords": [
+      "protecting the people you love",
+      "protect"
+    ]
   },
   {
     "slug": "post-beauty-premium",
@@ -816,7 +1271,11 @@
     "date": "2026-06-02",
     "category": "beauty",
     "image": "images/Beauty_premium_hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "beauty premium",
+      "makeup"
+    ]
   },
   {
     "slug": "post-emotional-safety",
@@ -825,7 +1284,12 @@
     "date": "2026-05-30",
     "category": "love",
     "image": "images/Emotional_safety_hero.jpg",
-    "readTime": 6
+    "readTime": 6,
+    "keywords": [
+      "emotional safety",
+      "emotional safety in relationships",
+      "emotionally safe"
+    ]
   },
   {
     "slug": "post-quiet-love",
@@ -834,7 +1298,12 @@
     "date": "2026-05-27",
     "category": "love",
     "image": "images/Quiet_love_hero.jpg",
-    "readTime": 6
+    "readTime": 6,
+    "keywords": [
+      "signs someone loves you",
+      "love you",
+      "quiet ways people show"
+    ]
   },
   {
     "slug": "post-love-left",
@@ -843,7 +1312,11 @@
     "date": "2026-05-27",
     "category": "love",
     "image": "images/Love_left_hero.jpg",
-    "readTime": 7
+    "readTime": 7,
+    "keywords": [
+      "grief after losing a partner",
+      "losing a partner"
+    ]
   },
   {
     "slug": "post-sugar-cravings",
@@ -852,7 +1325,12 @@
     "date": "2026-05-24",
     "category": "nourish",
     "image": "images/Sugar_craving_hero.jpg",
-    "readTime": 7
+    "readTime": 7,
+    "keywords": [
+      "sugar cravings",
+      "sugar cravings at night",
+      "cravings"
+    ]
   },
   {
     "slug": "post-quiet-anxiety",
@@ -861,7 +1339,12 @@
     "date": "2026-05-22",
     "category": "mind",
     "image": "images/Quiet_anxiety_hero.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "high-functioning anxiety",
+      "high functioning anxiety symptoms",
+      "high functioning anxiety"
+    ]
   },
   {
     "slug": "post-90-30-50",
@@ -870,7 +1353,12 @@
     "date": "2026-05-21",
     "category": "nourish",
     "image": "images/903050post_hero.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "90-30-50 method",
+      "90 30 50 method meal plan",
+      "90-30-50"
+    ]
   },
   {
     "slug": "post-spf-guide",
@@ -879,7 +1367,11 @@
     "date": "2026-05-21",
     "category": "beauty",
     "image": "images/SPF-sun-hero.jpg",
-    "readTime": 7
+    "readTime": 7,
+    "keywords": [
+      "sunscreen",
+      "spf"
+    ]
   },
   {
     "slug": "post-small-sanctuary",
@@ -888,7 +1380,12 @@
     "date": "2026-05-20",
     "category": "living",
     "image": "images/Small-space-hero.jpg",
-    "readTime": 7
+    "readTime": 7,
+    "keywords": [
+      "small space",
+      "small space ideas",
+      "sanctuary"
+    ]
   },
   {
     "slug": "post-period-eat-better",
@@ -897,7 +1394,12 @@
     "date": "2026-05-19",
     "category": "nourish",
     "image": "images/Period-eat-better hero.jpg",
-    "readTime": 12
+    "readTime": 12,
+    "keywords": [
+      "foods for period cramps",
+      "period cramps",
+      "your period"
+    ]
   },
   {
     "slug": "post-smile-white",
@@ -906,7 +1408,13 @@
     "date": "2026-05-19",
     "category": "beauty",
     "image": "images/smile-white-hero.jpg",
-    "readTime": 5
+    "readTime": 5,
+    "keywords": [
+      "whiten teeth naturally",
+      "whiten teeth naturally at home",
+      "whiten teeth",
+      "whiter teeth"
+    ]
   },
   {
     "slug": "post-gut-health",
@@ -915,7 +1423,11 @@
     "date": "2026-05-17",
     "category": "gut-health",
     "image": "images/gut-health-hero.jpg",
-    "readTime": 7
+    "readTime": 7,
+    "keywords": [
+      "gut health",
+      "gut health for beginners"
+    ]
   },
   {
     "slug": "post-tea-timing",
@@ -924,7 +1436,12 @@
     "date": "2026-05-17",
     "category": "nourish",
     "image": "images/Tea_post.jpg",
-    "readTime": 6
+    "readTime": 6,
+    "keywords": [
+      "best time to drink tea",
+      "tea",
+      "green tea"
+    ]
   },
   {
     "slug": "post-softness",
@@ -933,7 +1450,13 @@
     "date": "2026-05-13",
     "category": "mind",
     "image": "images/softness-hero.jpg",
-    "readTime": 6
+    "readTime": 6,
+    "keywords": [
+      "softness",
+      "soft",
+      "softness is strength",
+      "being soft"
+    ]
   },
   {
     "slug": "post-breakfast",
@@ -942,7 +1465,12 @@
     "date": "2026-05-12",
     "category": "nourish",
     "image": "images/breakfast-hero.jpg",
-    "readTime": 5
+    "readTime": 5,
+    "keywords": [
+      "breakfast for focus",
+      "best breakfast for focus and energy",
+      "protein breakfast"
+    ]
   },
   {
     "slug": "post-screen-skin",
@@ -951,7 +1479,11 @@
     "date": "2026-05-12",
     "category": "beauty",
     "image": "images/bluelight_image1.jpg",
-    "readTime": 7
+    "readTime": 7,
+    "keywords": [
+      "blue light",
+      "blue light skin damage"
+    ]
   },
   {
     "slug": "post-anxiety",
@@ -960,7 +1492,12 @@
     "date": "2026-05-10",
     "category": "mind",
     "image": "images/anxiety-overwhelm.jpg",
-    "readTime": 10
+    "readTime": 10,
+    "keywords": [
+      "types of anxiety",
+      "anxiety",
+      "anxious thoughts"
+    ]
   },
   {
     "slug": "post-banana-peel",
@@ -969,7 +1506,11 @@
     "date": "2026-05-10",
     "category": "beauty",
     "image": "images/pexels-yulia-shapereva-s-58861876-7941294.jpg",
-    "readTime": 5
+    "readTime": 5,
+    "keywords": [
+      "banana peel",
+      "banana peel on face"
+    ]
   },
   {
     "slug": "post-morning-pages",
@@ -978,7 +1519,12 @@
     "date": "2026-05-09",
     "category": "mind",
     "image": "images/pexels-n-voitkevich-10060448.jpg",
-    "readTime": 8
+    "readTime": 8,
+    "keywords": [
+      "morning pages",
+      "morning pages journaling",
+      "journaling"
+    ]
   },
   {
     "slug": "post-nyc-love",
@@ -987,7 +1533,11 @@
     "date": "2026-05-08",
     "category": "love",
     "image": "images/NYC_love_hero.jpg",
-    "readTime": 7
+    "readTime": 7,
+    "keywords": [
+      "dating in nyc",
+      "new york"
+    ]
   },
   {
     "slug": "post-water",
@@ -996,7 +1546,12 @@
     "date": "2026-05-08",
     "category": "nourish",
     "image": "images/pexels-image-hunter-281453274-13092685.jpg",
-    "readTime": 5
+    "readTime": 5,
+    "keywords": [
+      "when to drink water",
+      "drink water",
+      "hydration"
+    ]
   },
   {
     "slug": "post-acv-honey",
@@ -1005,7 +1560,13 @@
     "date": "2026-05-08",
     "category": "gut-health",
     "image": "images/pexels-jahratreza-37112385.jpg",
-    "readTime": 6
+    "readTime": 6,
+    "keywords": [
+      "acv and honey",
+      "apple cider vinegar and honey benefits",
+      "apple cider vinegar",
+      "acv"
+    ]
   },
   {
     "slug": "post-hair-foods",
@@ -1014,7 +1575,12 @@
     "date": "2026-05-08",
     "category": "beauty",
     "image": "images/pexels-will-wenwenyu-725741824-27824885.jpg",
-    "readTime": 6
+    "readTime": 6,
+    "keywords": [
+      "foods for hair growth",
+      "foods for hair growth and thickness",
+      "hair growth"
+    ]
   },
   {
     "slug": "post-home-mental-health",
@@ -1023,7 +1589,13 @@
     "date": "2026-05-08",
     "category": "living",
     "image": "images/Home mental health-Hero.jpg",
-    "readTime": 7
+    "readTime": 7,
+    "keywords": [
+      "home and mental health",
+      "home environment and mental health",
+      "your home",
+      "home environment"
+    ]
   },
   {
     "slug": "post-burnout",
@@ -1032,6 +1604,12 @@
     "date": "2026-05-07",
     "category": "mind",
     "image": "images/pexels-cordero-17343820.jpg",
-    "readTime": 7
+    "readTime": 7,
+    "keywords": [
+      "burnout",
+      "burnout symptoms",
+      "burned out",
+      "burnt out"
+    ]
   }
 ]

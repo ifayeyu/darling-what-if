@@ -55,28 +55,56 @@
     return out;
   }
 
-  function score(post, words) {
-    var title = post.title.toLowerCase();
-    var excerpt = (post.excerpt || '').toLowerCase();
-    var cat = labelFor(post.category).toLowerCase();
-    var total = 0;
+  /* ── Matching helpers: normalise, light stemming, synonyms ── */
+  var STOP = {'a':1,'an':1,'the':1,'and':1,'or':1,'of':1,'to':1,'for':1,'in':1,'on':1,'my':1,'i':1,'is':1,'it':1,'how':1,'what':1,'why':1,'do':1,'does':1,'with':1,'your':1,'you':1,'about':1,'best':1};
+  var SYN = {
+    'skin care':'skincare','skin-care':'skincare','sunscreen':'spf','sun screen':'spf',
+    'mom':'mother','mum':'mother','mommy':'mother','dad':'father','parent':'parents',
+    'dating':'relationship','boyfriend':'partner','girlfriend':'partner','husband':'partner','wife':'partner',
+    'stressed':'stress','tired':'sleep','insomnia':'sleep','bedtime':'sleep',
+    'selflove':'self-love','self love':'self-love','periods':'period','menstrual':'period',
+    'hormonal':'hormone','gut':'gut','digestion':'gut','bloating':'gut','teeth':'teeth','tooth':'teeth'
+  };
+  function norm(t) {
+    t = (t || '').toLowerCase().replace(/[\u2018\u2019]/g, "'");
+    Object.keys(SYN).forEach(function (k) {
+      if (k.indexOf(' ') !== -1 || k.indexOf('-') !== -1) t = t.split(k).join(SYN[k]);
+    });
+    return ' ' + t.replace(/[^a-z0-9'\- ]+/g, ' ').replace(/\s+/g, ' ') + ' ';
+  }
+  function stem(w) {
+    w = SYN[w] || w;
+    if (w.length > 5 && /ies$/.test(w)) return w.slice(0, -3) + 'y';
+    if (w.length > 5 && /ing$/.test(w)) return w.slice(0, -3);
+    if (w.length > 4 && /es$/.test(w) && !/ses$/.test(w)) return w.slice(0, -2);
+    if (w.length > 3 && /s$/.test(w) && !/ss$/.test(w)) return w.slice(0, -1);
+    return w;
+  }
+  function has(field, w) { return field.indexOf(w) !== -1; }
 
+  function score(post, words, any) {
+    var title = norm(post.title);
+    var kw = norm((post.keywords || []).join(' | '));
+    var excerpt = norm(post.excerpt);
+    var cat = norm(labelFor(post.category));
+    var total = 0, hits = 0, n = 0;
     for (var i = 0; i < words.length; i++) {
-      var w = words[i];
-      if (!w) continue;
-      var hit = false;
-
-      if (title === w) { total += 100; hit = true; }
-      else if (title.indexOf(w) === 0) { total += 60; hit = true; }
-      else if (title.indexOf(w) !== -1) { total += 40; hit = true; }
-
-      if (cat.indexOf(w) !== -1) { total += 25; hit = true; }
-
-      if (excerpt.indexOf(w) !== -1) { total += 15; hit = true; }
-
-      if (!hit) return -1; /* every word must match somewhere — AND search */
+      var raw = words[i];
+      if (!raw || STOP[raw]) continue;
+      n++;
+      var w = stem(raw), r = SYN[raw] || raw, hit = false;
+      function any2(f, pre) { return has(f, (pre || '') + w) || has(f, (pre || '') + r); }
+      if (any2(title, ' ')) { total += has(title, ' ' + r + ' ') ? 60 : 45; hit = true; }
+      if (any2(kw)) { total += 35; hit = true; }
+      if (any2(cat, ' ')) { total += 25; hit = true; }
+      if (any2(excerpt)) { total += 12; hit = true; }
+      if (hit) hits++;
+      else if (!any) return -1; /* AND search: every meaningful word must match */
     }
-    return total;
+    if (!n || !hits) return -1;
+    var phrase = norm(words.join(' ')).trim();
+    if (phrase.length > 3 && (has(title, phrase) || has(kw, phrase))) total += 80;
+    return total * (any ? hits / n : 1);
   }
 
   function injectStyles() {
@@ -205,7 +233,7 @@
       activeIndex = -1;
       if (!items.length) {
         countEl.hidden = true;
-        resultsEl.innerHTML = '<div class="ss-empty">No posts found. Try a different word.</div>';
+        resultsEl.innerHTML = '<div class="ss-empty">No posts found. Try a broader word — like &ldquo;sleep&rdquo;, &ldquo;skin&rdquo;, &ldquo;anxiety&rdquo; or &ldquo;parents&rdquo;.</div>';
         return;
       }
       countEl.hidden = false;
@@ -248,8 +276,14 @@
       var words = q.toLowerCase().split(/\s+/).filter(Boolean);
       var scored = [];
       for (var i = 0; i < allPosts.length; i++) {
-        var s = score(allPosts[i], words);
+        var s = score(allPosts[i], words, false);
         if (s > 0) scored.push({ post: allPosts[i], s: s });
+      }
+      if (!scored.length) { /* nothing matched every word: fall back to best partial matches */
+        for (var j = 0; j < allPosts.length; j++) {
+          var s2 = score(allPosts[j], words, true);
+          if (s2 > 0) scored.push({ post: allPosts[j], s: s2 });
+        }
       }
       scored.sort(function (a, b) {
         if (b.s !== a.s) return b.s - a.s;
