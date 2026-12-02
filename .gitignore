@@ -13,3 +13,6 @@ index-request-urls.txt
 # Claude working files and macOS folder metadata — never publish
 Claude outputs/
 .DS_Store
+
+# affiliate checker output
+affiliate-report.md

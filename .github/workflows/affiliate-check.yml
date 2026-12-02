@@ -1,0 +1,48 @@
+name: Weekly affiliate link check
+
+on:
+  schedule:
+    - cron: "7 14 * * 1"   # Mondays ~9am New York time
+  workflow_dispatch:         # lets you run it any time from the Actions tab
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Check affiliate links
+        id: check
+        continue-on-error: true
+        env:
+          CJ_API_TOKEN: ${{ secrets.CJ_API_TOKEN }}   # optional
+        run: python .github/scripts/affiliate_check.py .
+      - name: Show report on the run page
+        if: always()
+        run: cat affiliate-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Open or update an issue when links are broken (GitHub emails you)
+        if: steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="Affiliate links need fixing"
+          NUM=$(gh issue list --state open --search "$TITLE in:title" --json number -q '.[0].number')
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body-file affiliate-report.md
+          else
+            gh issue create --title "$TITLE" --body-file affiliate-report.md
+          fi
+      - name: Close the issue once everything passes
+        if: steps.check.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NUM=$(gh issue list --state open --search "Affiliate links need fixing in:title" --json number -q '.[0].number')
+          if [ -n "$NUM" ]; then gh issue close "$NUM" --comment "All affiliate links pass this week ✦"; fi

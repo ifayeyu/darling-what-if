@@ -1,0 +1,18 @@
+{
+  "_note": "Edit this file when you join or leave an affiliate program.",
+  "cj_publisher_id": "101758671",
+  "cj_company_id": "6553291",
+  "amazon_tag": "mywebsi080d9d-20",
+  "active_advertiser_domains": {
+    "iherb.com": "iHerb",
+    "expedia.com": "Expedia",
+    "cheapoair.com": "CheapOair",
+    "vrbo.com": "Vrbo",
+    "ecosmetics.com": "eCosmetics",
+    "peets.com": "Peet's Coffee",
+    "nordvpn.com": "NordVPN",
+    "canadapetcare.com": "Canada Pet Care",
+    "bestvetcare.com": "Best Vet Care"
+  },
+  "skip_pages": ["404.html"]
+}
