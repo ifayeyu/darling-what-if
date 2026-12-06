@@ -9,6 +9,7 @@
   var N = 5;
 
   var LABELS = {
+    "post-grocery-store-rules": "7 Grocery Store Rules",
     "post-happy-alone": "How to Be Happy Alone",
     "post-husband-material": "What \"Husband Material\" Means",
     "post-green-flags-character": "Green Flags in a Man",
