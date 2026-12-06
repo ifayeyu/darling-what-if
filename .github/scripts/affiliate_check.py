@@ -70,7 +70,7 @@ def scan(site):
             disclosed.add(page)
         for kind, url, rel, line in p.links:
             h = host(url)
-            if h in CJ_HOSTS or h.endswith("amazon.com") or h == "amzn.to":
+            if h in CJ_HOSTS or h.endswith("amazon.com") or h in ("amzn.to", "link.amazon"):
                 found.append((page, kind, url, rel, line))
                 pages_with_aff.add(page)
     return found, pages_with_aff, disclosed
@@ -166,11 +166,11 @@ def main():
     short_cache = {}
     for page, kind, url, rel, line in found:
         h = host(url)
-        if not (h.endswith("amazon.com") or h == "amzn.to") or kind != "a":
+        if not (h.endswith("amazon.com") or h in ("amzn.to", "link.amazon")) or kind != "a":
             continue
         if "sponsored" not in rel:
             warns.append(f"{page}:{line} Amazon link missing rel=\"sponsored\"")
-        if h == "amzn.to":
+        if h in ("amzn.to", "link.amazon"):
             if offline:
                 continue
             if url not in short_cache:
