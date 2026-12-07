@@ -109,7 +109,7 @@
 
   function render(allPosts) {
     var posts = allPosts
-      .filter(function (p) { return p.category === cat; })
+      .filter(function (p) { return cat === 'all' || p.category === cat; })
       .sort(function (a, b) { return new Date(b.date) - new Date(a.date); });
 
     if (!posts.length) {
