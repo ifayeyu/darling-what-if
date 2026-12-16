@@ -101,10 +101,9 @@
     }
 
     /* ── IMAGE PAIR ── */
-    .img-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 48px 0; align-items: start; }
+    .img-pair { margin: 48px 0; }
     .img-pair img { width: 100%; height: auto; display: block; }
-    .img-pair figcaption { grid-column: 1 / -1; font-size: 0.8rem; color: var(--text-muted); font-style: italic; text-align: center; margin-top: 4px; line-height: 1.6; }
-    @media (max-width: 560px) { .img-pair { grid-template-columns: 1fr; gap: 12px; } }
+    .img-pair figcaption { font-size: 0.8rem; color: var(--text-muted); font-style: italic; text-align: center; margin-top: 12px; line-height: 1.6; }
     .post-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 55%, rgba(250,250,247,0.15) 100%); pointer-events: none; }
 
     /* ── POST HEADER ── */
@@ -416,8 +415,7 @@
 
 
   <figure class="img-pair">
-    <img src="images/holiday-appetizers-1.jpg" alt="Pull-apart cheesy bread baked in the shape of a Christmas tree on a sheet pan, with a dish of marinara for dipping" loading="lazy" width="800" height="1200">
-    <img src="images/holiday-appetizers-2.jpg" alt="A tray of sesame-topped beef sliders skewered with wooden picks, packed close together for carrying" loading="lazy" width="800" height="1067">
+    <img src="images/holiday-appetizers.jpg" alt="Left: pull-apart cheesy bread baked in the shape of a Christmas tree on a sheet pan with a dish of marinara. Right: a tray of sesame-topped beef sliders skewered with wooden picks." loading="lazy" width="1200" height="763">
     <figcaption>Two that travel well for opposite reasons — the pull-apart tree because you can shape it a day ahead, the sliders because they're built as one pan and carry warm.</figcaption>
   </figure>
 
