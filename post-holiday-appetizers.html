@@ -101,8 +101,8 @@
     }
 
     /* ── IMAGE PAIR ── */
-    .img-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 48px 0; }
-    .img-pair img { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; }
+    .img-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 48px 0; align-items: start; }
+    .img-pair img { width: 100%; height: auto; display: block; }
     .img-pair figcaption { grid-column: 1 / -1; font-size: 0.8rem; color: var(--text-muted); font-style: italic; text-align: center; margin-top: 4px; line-height: 1.6; }
     @media (max-width: 560px) { .img-pair { grid-template-columns: 1fr; gap: 12px; } }
     .post-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 55%, rgba(250,250,247,0.15) 100%); pointer-events: none; }
