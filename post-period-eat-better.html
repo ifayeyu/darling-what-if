@@ -169,6 +169,13 @@
     .checklist li strong { display: block; font-weight: 500; margin-bottom: 3px; }
 
     /* ── INTERNAL LINKS ── */
+    .internal-links--single { padding: 32px 40px; }
+    .next-read { display: block; text-decoration: none; color: inherit; border: 0 !important; }
+    .next-read__title { display: block; font-family: var(--serif); font-size: 1.35rem; line-height: 1.35; color: var(--text); margin-bottom: 10px; }
+    .next-read__excerpt { display: block; font-size: .93rem; line-height: 1.7; color: var(--text-muted); margin-bottom: 14px; }
+    .next-read__cta { font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-dark); }
+    .next-read:hover .next-read__title { color: var(--gold); }
+    @media (max-width: 680px) { .internal-links--single { padding: 26px 24px; } .next-read__title { font-size: 1.2rem; } }
     .internal-links { margin: 56px 0; padding: 36px 40px; border: 1px solid var(--border); background: var(--white); }
     .internal-links__title { font-size: 0.67rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 20px; display: block; }
     .internal-links ul { display: flex; flex-direction: column; gap: 14px; }
@@ -400,13 +407,9 @@
 
 
   <!-- Internal links -->
-  <div class="internal-links">
-    <span class="internal-links__title">You might also want to read</span>
-    <ul>
-      <li><a href="post-sugar-cravings.html">Sugar Cravings Explained: 6 Hidden Causes (Not Willpower)</a></li>
-      <li><a href="post-magnesium.html">Magnesium Benefits: The Mineral for Sleep, Stress &amp; Skin</a></li>
-      <li><a href="post-gut-health.html">Five Things Your Gut Has Been Quietly Asking You For</a></li>
-    </ul>
+  <div class="internal-links internal-links--single" data-variant="single">
+    <span class="internal-links__title">Read this next</span>
+    <a class="next-read" href="/post-food-fertility"><span class="next-read__title">Foods for Fertility: Why American Food May Hurt It</span><span class="next-read__excerpt">Foods for fertility, and the ones working against it: why the American diet may be quietly hurting fertility, and what to eat instead.</span><span class="next-read__cta">Read the post &rarr;</span></a>
   </div>
 
 
@@ -725,5 +728,6 @@
 <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
 <script src="search.js" defer></script>
 <script src="footer-recent.js" defer></script>
+<script src="/engagement.js" defer></script>
 </body>
 </html>
