@@ -2,20 +2,27 @@
    Events (all include post + variant):
    - module_view   : the "Keep reading" box or the end cards came into view
    - related_click : a click to another post, with module = keep_reading | cards | inline | other
-   - read_depth    : how far through the article a reader got (25/50/75/100)                */
+   - read_depth    : how far through the article a reader got (25/50/75/100)
+
+   variant = "single" | "three" for posts in the A/B cohort, or "none" for posts
+   published after the test began. Posts with variant "none" are still fully
+   tracked — they are simply excluded from the A/B comparison. Module detection
+   below deliberately does NOT depend on data-variant, so untested posts still
+   report keep_reading clicks and views correctly.                             */
 (function () {
   'use strict';
   if (!/^\/post-/.test(location.pathname)) return;
   var post = location.pathname.replace(/\.html$/, '');
-  var box = document.querySelector('.internal-links[data-variant]');
-  var variant = box ? box.getAttribute('data-variant') : 'none';
+  var box = document.querySelector('.internal-links');
+  var variantBox = document.querySelector('.internal-links[data-variant]');
+  var variant = variantBox ? variantBox.getAttribute('data-variant') : 'none';
   function send(name, params) {
     params = params || {};
     params.post = post; params.variant = variant;
     if (window.gtag) window.gtag('event', name, params);
   }
   function moduleOf(el) {
-    if (el.closest('.internal-links[data-variant]')) return 'keep_reading';
+    if (el.closest('.internal-links')) return 'keep_reading';
     if (el.closest('.related-posts')) return 'cards';
     if (el.closest('.post-body, .post-content, article')) return 'inline';
     return 'other';
