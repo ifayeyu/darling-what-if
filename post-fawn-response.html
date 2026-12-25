@@ -131,6 +131,28 @@
     .stat-callout__number { font-family: var(--serif); font-size: 2.4rem; font-weight: 400; color: var(--gold); line-height: 1.1; flex-shrink: 0; }
     .stat-callout__text { font-size: 0.95rem; color: var(--text); line-height: 1.8; }
 
+    /* ── FOUR Fs TABLE ── */
+    .four-fs { margin: 48px 0; }
+    .four-fs__caption { font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; display: block; }
+    .four-fs table { width: 100%; border-collapse: collapse; font-size: 0.94rem; }
+    .four-fs th { text-align: left; font-family: var(--sans); font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); font-weight: 400; padding: 0 16px 12px 0; border-bottom: 1px solid var(--border); }
+    .four-fs td { padding: 18px 16px 18px 0; border-bottom: 1px solid var(--border); vertical-align: top; line-height: 1.7; color: var(--text-muted); }
+    .four-fs td:first-child { font-family: var(--serif); font-size: 1.12rem; color: var(--text); white-space: nowrap; width: 1%; }
+    .four-fs td:nth-child(2) { color: var(--text); width: 30%; }
+    .four-fs tr.is-subject td { background: var(--gold-faint); }
+    .four-fs tr.is-subject td:first-child { color: var(--gold-dark); font-weight: 500; }
+    .four-fs__note { font-size: 0.82rem; color: var(--text-muted); font-style: italic; margin-top: 14px; line-height: 1.7; }
+    @media (max-width: 680px) {
+      .four-fs thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+      .four-fs tr { display: block; padding: 18px 0; border-bottom: 1px solid var(--border); }
+      .four-fs td { display: block; border: 0; padding: 0 0 8px; width: auto !important; }
+      .four-fs td:first-child { font-size: 1.18rem; margin-bottom: 6px; white-space: normal; }
+      .four-fs td:nth-child(2)::before { content: 'Core instinct: '; color: var(--gold-dark); }
+      .four-fs td:nth-child(3)::before { content: 'In daily life: '; color: var(--gold-dark); }
+      .four-fs tr.is-subject { background: var(--gold-faint); padding: 18px 16px; }
+      .four-fs tr.is-subject td { background: none; }
+    }
+    .sign__label { display: inline-block; font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-dark); background: var(--gold-faint); padding: 3px 10px; border-radius: 100px; margin-bottom: 10px; }
     /* ── SIGNS LIST ── */
     .signs { margin: 48px 0; }
     .sign { border-top: 1px solid var(--border); padding: 28px 0; display: flex; gap: 24px; align-items: flex-start; }
@@ -339,7 +361,7 @@
     <div class="byline-dot"></div>
     <span>By <a href="/about">Faye Livia</a></span>
     <div class="byline-dot"></div>
-    <span>14 min read</span>
+    <span>17 min read</span>
   </div>
 
   <div class="post-header-rule"></div>
@@ -370,6 +392,23 @@
   <p>It's the least recognized of the four, largely because it doesn't look like fear. It looks like kindness. It looks like emotional maturity. It gets you complimented at work and relied on by friends. Nobody stages an intervention for someone who's <em>too</em> accommodating — which is precisely why it can run, unexamined, for an entire adult life.</p>
 
 
+
+  <figure class="four-fs">
+    <span class="four-fs__caption">The four survival responses</span>
+    <table>
+      <thead>
+        <tr><th>Response</th><th>Core instinct</th><th>How it looks in daily life</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Fight</td><td>Confront and overpower the threat</td><td>Anger, defensiveness, irritability, trying to control situations or people</td></tr>
+        <tr><td>Flight</td><td>Escape or outrun the threat</td><td>Avoidance, overworking, perfectionism, staying constantly busy or distracted</td></tr>
+        <tr><td>Freeze</td><td>Shut down and stay still until the danger passes</td><td>Dissociation, brain fog, emotional numbness, procrastinating, feeling stuck</td></tr>
+        <tr class="is-subject"><td>Fawn</td><td>Appease and soothe the threat</td><td>Chronic people-pleasing, over-apologising, weak boundaries, suppressing your own needs</td></tr>
+      </tbody>
+    </table>
+    <p class="four-fs__note">Fight and flight were named by Walter Cannon in the 1920s. Freeze was added later. Fawn &mdash; the fourth &mdash; was identified by psychotherapist Pete Walker in <em>Complex PTSD: From Surviving to Thriving</em> (2013).</p>
+  </figure>
+
   <h2>What Fawning <em>Actually Looks Like</em></h2>
 
   <p>Fawning rarely announces itself as fear. It shows up as a set of everyday habits that feel, from the inside, like good character. A few of the most common:</p>
@@ -379,6 +418,7 @@
     <div class="sign">
       <div class="sign__num">01</div>
       <div class="sign__body">
+        <span class="sign__label">Reflexive agreement</span>
         <h3>People-pleasing that runs on autopilot</h3>
         <p>Not the occasional favor — a near-constant, automatic prioritizing of other people's wants and needs ahead of your own, often before you've even registered that you have a preference of your own to weigh against theirs.</p>
       </div>
@@ -387,6 +427,7 @@
     <div class="sign">
       <div class="sign__num">02</div>
       <div class="sign__body">
+        <span class="sign__label">Over-accommodation</span>
         <h3>Over-accommodating, reflexively</h3>
         <p>Apologizing before anyone's asked you to. Changing your opinion mid-sentence because you felt the room shift. Agreeing to something you didn't actually want, purely because agreement felt safer than the alternative.</p>
       </div>
@@ -395,6 +436,7 @@
     <div class="sign">
       <div class="sign__num">03</div>
       <div class="sign__body">
+        <span class="sign__label">Self-erasure</span>
         <h3>Self-abandonment dressed as flexibility</h3>
         <p>Ignoring your own limits, needs, and feelings — not occasionally, but as a default setting — because attending to them felt riskier than setting them aside. <strong>You learned to leave yourself before anyone else could leave you.</strong></p>
       </div>
@@ -403,6 +445,7 @@
     <div class="sign">
       <div class="sign__num">04</div>
       <div class="sign__body">
+        <span class="sign__label">Over-apologising</span>
         <h3>A "no" that costs you physically</h3>
         <p>Not mild reluctance — real anxiety, a tight chest, a racing heart, at the mere attempt to set a boundary. The body reacting as though something is actually at stake, because at some point in your history, something genuinely was.</p>
       </div>
@@ -411,6 +454,7 @@
     <div class="sign">
       <div class="sign__num">05</div>
       <div class="sign__body">
+        <span class="sign__label">Hyper-attunement</span>
         <h3>Reading the room like it's a job</h3>
         <p>A constant, low-grade scan of everyone's mood, tone, and micro-expressions — becoming a chameleon, a sponge for whatever the room needs you to be, so that conflict never gets the chance to start in the first place.</p>
       </div>
