@@ -35,7 +35,7 @@
     "post-relationship-mirroring": "The Mirroring Effect",
     "post-attachment-style-daily-choice": "Attachment Style & Daily Choice",
     "post-clean-beauty-meaning": "What Clean Beauty Actually Means",
-    "post-gratitude-inflammation": "Gratitude Is Actually Medicine",
+    "post-gratitude-inflammation": "What Gratitude Taught Me",
     "post-mushroom-coffee": "Mushroom Coffee",
     "post-chronic-stress-inflammation": "Chronic Stress & Inflammation",
     "post-looking-younger": "The Science of Looking Younger",
